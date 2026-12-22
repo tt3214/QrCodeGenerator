@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>QrCodeGenerator</AssemblyName>
+    <RootNamespace>QrCodeGenerator</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>QR Code Generator</Product>
+    <Description>Makes QR codes for text, web addresses, Wi-Fi, contacts, email and phone numbers offline.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
